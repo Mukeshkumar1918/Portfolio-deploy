@@ -41,7 +41,7 @@ const ConnectSection = () => {
           <p className="text-info fs-5">Let's work together on your next project</p>
         </div>
 
-        <Row className="g-4 mb-5 justify-content-center">
+        <Row className="g-5 mb-5 justify-content-center">
           {contactMethods.map((method, index) => (
             <Col key={index} sm={6} md={4} lg={3}>
               <a 

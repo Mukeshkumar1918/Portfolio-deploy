@@ -3,8 +3,8 @@ import profilePhoto from "@/assets/profile-photo.jpg";
 
 const HeroSection = () => {
   return (
-    <section id="hero" className="min-vh-100 d-flex align-items-center bg-purple pt-5">
-      <Container className="pt-5">
+    <section id="hero" className="min-vh-100 d-flex align-items-center bg-purple ">
+      <Container >
         <Row className="align-items-center g-5">
           <Col md={6} className="animate-fadeIn">
             <div className="text-white">
@@ -71,12 +71,12 @@ const HeroSection = () => {
 
           <Col md={6} className="text-center animate-fadeIn">
             <div className="position-relative d-inline-block">
-              <div className="position-absolute top-0 start-0 w-100 h-100 bg-info opacity-25 rounded-circle blur"></div>
+              
               <img
                 src={profilePhoto}
                 alt="Mukeshkumar Parasuraman"
                 className="img-fluid rounded-circle shadow-lg position-relative hover-zoom"
-                style={{ maxWidth: "450px", width: "100%" }}
+                style={{maxWidth:"100%", width: "550px", height:"600px", objectFit:"cover", border:"50px solid white"}}
               />
             </div>
           </Col>

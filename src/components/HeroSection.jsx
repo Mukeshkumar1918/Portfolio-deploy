@@ -37,7 +37,7 @@ const HeroSection = () => {
                   className="text-white hover-glow"
                 >
                   <i className="bi bi-envelope fs-2"></i>
-                </a>
+                </a>b 
                 <a
                   href="https://www.linkedin.com/in/mukesh-kumar-p-216328311/"
                   target="_blank"
